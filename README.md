@@ -1,3 +1,11 @@
+# IISSI2 — Exam Statements & Solutions (DeliverUS)
+
+Repository based on the DeliverUS codebase containing different practical exam statements and my solutions for the IISSI2 course (University of Seville).
+
+Note: Each Git branch in this repository corresponds to a different exam / mock exam statement and its solution. Use the branch selector above to browse them.
+
+<br><br><br>
+
 # IISSI-2 IS: Examen de laboratorio
 
 ## Proyecto base suministrado
